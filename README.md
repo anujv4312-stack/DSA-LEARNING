@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0907-sum-of-subarray-minimums) |
 ## Simulation
 |  |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1020-number-of-enclaves) |
@@ -508,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0994-rotting-oranges) |
@@ -551,6 +555,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
 ## Graph Coloring
 |  |
@@ -582,4 +587,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0127-word-ladder) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->

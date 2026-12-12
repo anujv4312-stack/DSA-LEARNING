@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Monotonic Queue
 |  |
@@ -487,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
@@ -556,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
@@ -595,12 +599,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0743-network-delay-time) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Bellman–Ford Algorithm

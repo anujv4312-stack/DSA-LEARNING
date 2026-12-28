@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0735-asteroid-collision) |
+| [0827-making-a-large-island](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0827-making-a-large-island) |
 | [0860-lemonade-change](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0904-fruit-into-baskets) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0827-making-a-large-island) |
 | [0994-rotting-oranges](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0827-making-a-large-island) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -525,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0827-making-a-large-island) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1020-number-of-enclaves) |
@@ -561,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0785-is-graph-bipartite) |
+| [0827-making-a-large-island](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anujv4312-stack/DSA-LEARNING/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Graph Theory
